@@ -1,0 +1,6 @@
+# Licensing
+
+- **This repository** (text, diagrams, experiment pages, decision records, screenshots and metadata authored by the Eclyra team, owned by Douglas James Ingle) is released under the **GNU Affero General Public License v3.0**; see [`LICENSE`](LICENSE). This follows the licensing set-up of the public [Eclyra](https://github.com/ECLYRA/ECLYRA) repository, which is the reference; see its [LICENSING.md](https://github.com/ECLYRA/ECLYRA/blob/master/LICENSING.md).
+- **Cited third-party works keep their own licences and copyrights.** The bibliography in [`references/references.bib`](references/references.bib) contains metadata only; titles, abstracts, figures and results of cited papers, standards and benchmarks belong to their authors and publishers and are quoted or summarised for scholarly purposes.
+- **Trademarks.** Names of third-party products, frameworks, standards and vulnerable applications (for example MITRE ATT&CK, OWASP Juice Shop, DVGA, crAPI) belong to their owners and are used for identification only.
+- **Code** referenced from this repository lives in [Eclyra](https://github.com/ECLYRA/ECLYRA) under that repository's licence. Eclyra Pro is proprietary and is not distributed here.
